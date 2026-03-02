@@ -15,34 +15,50 @@ body {
 
 .nav {
   width: 100%;
-  height: 97px;
-  display: grid;
-  grid-template-columns: 1fr 2fr;
+  display: flex; /* use flex for simpler alignment */
+  align-items: center; /* vertically center items */
+  justify-content: space-between; /* spread logo and links */
+  padding: 10px 60px;
+  background: linear-gradient(135deg, #83d299 0%, #6bc186 100%);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.navbar1 {
+  display: flex;
   align-items: center;
-  padding: 0 80px;
-  background-color: #83d299;
+  justify-content: flex-start;
+  flex: 0 0 auto; /* keep logo size natural */
 }
 
 .navbar2 {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end; /* push links to right */
   align-items: center;
+  flex: 1; /* take remaining space */
+  gap: 40px;
 }
+
 .navbar2 a {
   text-decoration: none;
-  font-size: 20px;
-  color: black;
-  transition: 0.3s;
-  font-weight: bolder;
+  font-size: 17px;
+  color: #1a1a1a;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
 }
 
 .navbar2 a:hover {
-    transform: scale(1.2);
+  color: white;
+  transform: translateY(-2px);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 .nav-items {
   display: flex;
   gap: 35px;
+  align-items: center;
+  justify-content: center; /* center links within available space */
 }
 
 .navbar3 {
@@ -70,17 +86,25 @@ body {
 
 /* ================= HERO ================= */
 
+.about-text {
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
 .main {
   text-align: center;
-  margin: 70px 0;
+  margin: 0;
+  padding: 20px 0 15px 0;
 }
 
 .main-heading h1 {
   font-size: 42px;
+  margin: 0;
 }
 
 .main-heading p {
-  margin-top: 20px;
+  margin-top: 10px;
   font-size: 1.4rem;
   line-height: 1.875rem;
   color: black;
@@ -141,7 +165,7 @@ body {
 .content,
 .mainbox2 {
   width: 85%;
-  margin: 30px auto;
+  margin: 15px auto;
 }
 
 /* GRID layout for textarea & suggestion */
@@ -243,6 +267,33 @@ body {
   border-radius: 12px;
 }
 
+/* ================= ABOUT ME SECTION ================= */
+
+/* Responsive Design for About Section */
+@media (max-width: 768px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-photo .about-img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .about-title {
+    font-size: 32px;
+  }
+
+  .about-content h2 {
+    font-size: 28px;
+  }
+
+  .about-section {
+    padding: 50px 30px;
+  }
+}
+
 /* ================= FAQ ================= */
 
 .faq-section {
@@ -337,7 +388,6 @@ body {
 }
 /* ================= MOBILE ================= */
 @media (max-width: 600px) {
-
   /* Navbar */
   .nav {
     grid-template-columns: 1fr;
@@ -399,10 +449,8 @@ body {
   .faq-container {
     width: 90%;
   }
-
 }
 @media (min-width: 601px) and (max-width: 900px) {
-
   .nav {
     padding: 0 40px;
   }
@@ -432,8 +480,8 @@ body {
     width: 85%;
   }
 }
-.whatsapp{
-  img{
+.whatsapp {
+  img {
     width: 80px;
     height: 70px;
     position: fixed;
@@ -443,4 +491,65 @@ body {
     transition: 0.3s;
     background-color: aqua;
   }
+}
+.footer {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+  padding: 50px 20px 20px;
+  margin-top: 60px;
+}
+
+.footer-profile {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer-photo img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid #00c6ff;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  transition: 0.4s ease;
+}
+
+.footer-photo img:hover {
+  transform: scale(1.05);
+}
+
+.footer-details {
+  max-width: 500px;
+}
+
+.footer-details h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #00c6ff;
+}
+
+.footer-details p {
+  margin: 6px 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.footer-about {
+  margin-top: 15px;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 15px;
+  font-size: 14px;
+  opacity: 0.8;
 }

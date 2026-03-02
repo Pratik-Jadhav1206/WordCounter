@@ -61,3 +61,4 @@ window.onload = function () {
     const title = document.getElementById("animatedTitle");
     title.style.animationPlayState = "running";
 };
+document.getElementById("year").textContent = new Date().getFullYear();
