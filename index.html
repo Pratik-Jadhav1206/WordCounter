@@ -10,13 +10,67 @@
 
 <body>
 
+    <!-- Floating Profile Card -->
+    <div class="floating-profile" id="profileCard">
 
+        <div class="footer-photo">
+            <img src="./image copy.png" alt="Pratik Jadhav">
+        </div>
 
+        <div class="footer-details">
+
+            <h2>Pratik Jadhav</h2>
+
+            <p><strong>Course:</strong> BSc Computer Science</p>
+            <p><strong>University:</strong> Savitribai Phule Pune University</p>
+            <p><strong>Role:</strong> Aspiring Full Stack Developer</p>
+            <p><strong>Phone:</strong> +91 9021844769</p>
+            <p><strong>Email:</strong> pratikjadhav4716@gmail.com</p>
+            <p><strong>Location:</strong> Maharashtra, India</p>
+
+            <h3>Technical Skills</h3>
+            <p>HTML, CSS, JavaScript</p>
+            <p>JSP, JDBC</p>
+            <p>MySQL</p>
+            <p>Basic Java, OOP in Java</p>
+
+            <h3>Projects</h3>
+
+            <p>
+                <strong>Institute Management System</strong><br>
+                Developed using JSP & JDBC with student registration,
+                login system and dashboard.
+            </p>
+
+            <p>
+                <strong>Word Counter Web App</strong><br>
+                Real-time word, character and sentence counter using JavaScript.
+            </p>
+
+            <h3>Mentored By</h3>
+            <p>Chipi Technologies Pvt. Ltd.</p>
+
+            <h3>About Me</h3>
+            <p class="footer-about">
+                I am a dedicated BSc Computer Science student passionate about
+                web development and problem-solving. I enjoy building responsive,
+                user-friendly applications and continuously improving my coding
+                skills. My goal is to become a professional Full Stack Developer
+                and contribute to innovative software solutions.
+            </p>
+
+        </div>
+
+        <button class="read-btn" onclick="toggleProfile()">Read More</button>
+
+    </div>
+
+    </div>
 
     <div class="nav">
         <div class="navbar1">
             <div class="logo">
-                <img src="./image.png" alt="">
+                <img src="./image copy 3.png" alt="">
             </div>
         </div>
 
@@ -24,7 +78,7 @@
 
             <div class="nav-items">
                 <a href="#">Home</a>
-                <a href="#about">About</a>
+                <a href="#about">FAQ</a>
                 <a href="#contact">Contact</a>
             </div>
 
@@ -124,51 +178,44 @@
                 </div>
             </div>
 
-            <div class="faq-item">
-                <div class="faq-question">
-                    <h3>How do I use a word counter?</h3>
-                    <span class="arrow">&#9660;</span>
-                </div>
-                <div class="faq-answer">
-                    <p>To use a word counter, simply type or paste your text into the provided text box. The tool will
-                        automatically calculate and display the number of words, characters, and sentences in real time.
-                        As you edit your content, the counts update instantly, helping you stay within your required
-                        word limit.</p>
-                </div>
-            </div>
 
         </div>
     </section>
-    <footer class="footer" id="contact">
+    <footer class="footer">
+        <div class="footer-container">
 
-        <div class="footer-profile">
-
-            <div class="footer-photo">
-                <img src="./image copy.png" alt="Profile Photo">
+            <!-- Logo & About -->
+            <div class="footer-section">
+                <h2 class="footer-logo">Free Word Counter</h2>
+                <p>
+                    A simple and powerful online tool to count words, characters,
+                    and sentences instantly. Improve your writing with real-time feedback.
+                </p>
             </div>
 
-            <div class="footer-details">
-                <h2>Pratik Jadhav</h2>
-                <p><strong>Course:</strong> BSc Computer Science</p>
-                <p><strong>Phone:</strong> 9021844769</p>
-                <p><strong>Email:</strong> pratikjadhav4716@gmail.com</p>
-                <p><strong>Technology:</strong> HTML, CSS, JavaScript</p>
-                <p><strong>Mentored By:</strong> Chipi Technologies Pvt. Ltd.</p>
-                <p class="footer-about">
-                    I am a dedicated BSc Computer Science student and aspiring Full Stack Developer with hands-on
-                    experience in HTML, CSS, JavaScript, JSP, and JDBC. I have developed academic projects like an
-                    Institute Management System and continuously practice building responsive websites. I am passionate
-                    about clean code, problem-solving, and learning new technologies to grow as a professional software
-                    developer.
-                </p>
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-section" id="contact">
+                <h3>Contact Us</h3>
+                <p>Email: pratikjadhav4716@gmail.com</p>
+                <p>Phone: +91 9021844769</p>
+                <p>Location: Maharashtra , India</p>
             </div>
 
         </div>
 
         <div class="footer-bottom">
-            <p>© 2026 Pratik Jadhav | All Rights Reserved</p>
+            <p>©2026 Free Word Counter | All Rights Reserved</p>
         </div>
-
     </footer>
     <script src="script.js"></script>
 </body>
