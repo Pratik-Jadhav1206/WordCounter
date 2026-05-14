@@ -121,18 +121,13 @@ body {
   position: relative;
   display: inline-block;
   padding: 20px 50px;
-  border-radius: 12px;
-  background: white;
-  overflow: hidden;
-}
+  border-radius: 20px;
 
-#animatedTitle::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  padding: 3px;
-  border-radius: 12px;
-  background: linear-gradient(
+  background: white;
+
+  /* Simple colorful border */
+  border: 4px solid;
+  border-image: linear-gradient(
     90deg,
     red,
     orange,
@@ -140,26 +135,10 @@ body {
     green,
     blue,
     indigo,
-    violet,
-    red
-  );
-  background-size: 300%;
-  animation: moveBorder 4s linear infinite;
-  -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
+    violet
+  ) 1;
 }
 
-@keyframes moveBorder {
-  0% {
-    background-position: 0%;
-  }
-  100% {
-    background-position: 300%;
-  }
-}
 
 
 .floating-profile{
